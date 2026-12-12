@@ -4,11 +4,11 @@
 
 Write ONE word or number after each colon. Don't change anything else on the line.
 
-- W1 What does `"7" + 2` give? Write it without quotes:
-- W2 `let a = 10; a = a % 4;` What is `a` now:
-- W3 Is `false` a string, a number or a boolean (string / number / boolean):
-- W4 `function f(x) { x * 2; }` What does `f(4)` give back:
-- W5 Let `n` be the number of characters in YOUR GitHub username (the one on line 1 of `script.js`). What is `n * 2 + 1`:
+- W1 What does `"7" + 2` give? Write it without quotes:72
+- W2 `let a = 10; a = a % 4;` What is `a` now: 2
+- W3 Is `false` a string, a number or a boolean (string / number / boolean): boolean
+- W4 `function f(x) { x * 2; }` What does `f(4)` give back: undefined
+- W5 Let `n` be the number of characters in YOUR GitHub username (the one on line 1 of `script.js`). What is `n * 2 + 1`: 23
 
 ## Explain it
 
@@ -17,8 +17,8 @@ words. Don't delete or change the question lines.
 
 ## Q1. Before you fixed it, `withTax(200)` printed 220 in the Console, but the test still said it gave back `undefined`. Why? What is the difference between `return` and `console.log`?
 
-Your answer:
+Your answer: console.log() only shows a value on the screen. It does not return the value from a function. The return statement sends the value back so we can use it later. That is why withTax(200) showed 220 but returned undefined.
 
 ## Q2. Why did `addPoints` crash with `const`, and why does `let` fix it? For your three B1 variables, why is `cupsSold` a `let` but `shopName` a `const`?
 
-Your answer:
+Your answer: const does not allow us to change a variable's value. The addPoints function crashed because it tried to change a const variable. let fixes this because it allows us to change the value. cupsSold is a let because its value can change, while shopName and isOpen are const because their values do not need to change.
